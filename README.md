@@ -33,6 +33,10 @@
 
 Node.js、Chrome DevTools Protocol、Playwright、React、Ant Design、esbuild。
 
+## 和 OpsPanda 的区别
+
+[OpsPanda](https://github.com/chenminghuan-cn/opspanda) 把账号托管在云电脑上，每台机器上有常驻的探针负责采集和执行，还有团队、权限这一整套。浏览器池要轻得多：在本机多开 Chrome，只负责把登录态留住，给别的脚本复用，没有探针，也没有团队协作。
+
 ## 关于源码
 
 闭源，不提供代码。想交流的话，可以通过 GitHub 主页找我。
